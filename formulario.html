@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body style="background-color: #f0f4f8; text-align: center;">
+
+    <header style="background-color: #2c3e50; padding: 16px;">
+        <h1 style="color: white; margin: 0 0 8px 0;">Formulario</h1>
+        <p style="color: #bdc3cb; margin: 0 0 12px 0;">Este es el formulario con los inputs usados.</p>
+        <nav>
+            <a href="index.html" style="color: white; background-color: #3d5166; padding: 6px 14px; border-radius: 5px; text-decoration: none; margin-right: 6px;">Inicio</a>
+            <a href="formulario.html" style="color: #2c3e50; background-color: #f1c40f; padding: 6px 14px; border-radius: 5px; text-decoration: none; margin-right: 6px; font-weight: bold;">Formulario</a>
+            <a href="input.html" style="color: white; background-color: #3d5166; padding: 6px 14px; border-radius: 5px; text-decoration: none;">Información inputs</a>
+        </nav>
+    </header>
+
+    <main>
+        <form action="" method="post" style="display: inline-block; text-align: left; background-color: white; padding: 24px; margin: 24px; border-radius: 8px; border: 1px solid #ccc;">
+
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required placeholder="Escriba su nombre"><br><br>
+
+            <label for="apellido">Apellido:</label><br>
+            <input type="text" id="apellido" name="apellido" placeholder="Escriba su apellido"><br><br>
+
+            <label for="telefono">Número celular:</label><br>
+            <input type="tel" id="telefono" name="telefono" required placeholder="Escriba su número"><br><br>
+
+            <label for="correo">Correo electrónico:</label><br>
+            <input type="email" id="correo" name="correo" required placeholder="ejemplo@gmail.com"><br><br>
+
+            <label for="contraseña">Contraseña:</label><br>
+            <input type="password" id="contraseña" name="contraseña" required placeholder="Escriba su contraseña"><br><br>
+
+            <label for="cedula">Cédula (imagen o PDF):</label><br>
+            <input type="file" id="cedula" name="cedula" accept=".pdf,.jpg,.png"><br><br>
+
+            <label for="foto">Foto de perfil:</label><br>
+            <input type="file" id="foto" name="foto" accept="image/*"><br><br>
+
+            <label>Estado civil:</label><br>
+            <input type="radio" id="soltero" name="estado" value="soltero">
+            <label for="soltero">Soltero</label><br>
+            <input type="radio" id="casado" name="estado" value="casado">
+            <label for="casado">Casado</label><br>
+            <input type="radio" id="viudo" name="estado" value="viudo">
+            <label for="viudo">Viudo</label><br><br>
+
+            <label>Intereses:</label><br>
+            <input type="checkbox" id="tecnologia" name="intereses" value="tecnologia">
+            <label for="tecnologia">Tecnología</label><br>
+            <input type="checkbox" id="deportes" name="intereses" value="deportes">
+            <label for="deportes">Deportes</label><br>
+            <input type="checkbox" id="arte" name="intereses" value="arte">
+            <label for="arte">Arte</label><br><br>
+
+            <label for="pais">País:</label><br>
+            <select id="pais" name="pais">
+                <option value="">-- Seleccione --</option>
+                <option value="ec">Ecuador</option>
+                <option value="co">Colombia</option>
+                <option value="pe">Perú</option>
+                <option value="mx">México</option>
+            </select><br><br>
+
+            <label for="fecha">Fecha de nacimiento:</label><br>
+            <input type="date" id="fecha" name="fecha"><br><br>
+
+            <label for="hora">Hora preferida de contacto:</label><br>
+            <input type="time" id="hora" name="hora"><br><br>
+
+            <label for="color">Color favorito:</label><br>
+            <input type="color" id="color" name="color"><br><br>
+
+            <label for="web">Sitio web:</label><br>
+            <input type="url" id="web" name="web" placeholder="https://mipagina.com"><br><br>
+
+            <label for="satisfaccion">Nivel de satisfacción:</label><br>
+            <input type="range" id="satisfaccion" name="satisfaccion" min="0" max="100"><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="5" cols="30" required placeholder="Escriba su mensaje"></textarea><br><br>
+
+            <input type="checkbox" id="terminos" name="terminos" required>
+            <label for="terminos">Acepto los términos y condiciones</label><br><br>
+
+            <button type="submit" style="background-color: #27ae60; color: white; border: none; padding: 8px 18px; border-radius: 5px; cursor: pointer;">Enviar formulario</button>
+            <button type="reset" style="background-color: #e74c3c; color: white; border: none; padding: 8px 18px; border-radius: 5px; cursor: pointer;">Limpiar formulario</button>
+
+        </form>
+    </main>
+
+    <footer style="background-color: #2c3e50; color: white; padding: 12px; margin-top: 20px;">
+        <p>&copy; 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
